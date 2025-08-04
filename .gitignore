@@ -1,0 +1,56 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+# Maven (Java backend)
+target/
+*.log
+
+# Node/React frontend
+/frontend/user-management/node_modules/
+/frontend/user-management/dist/
+/frontend/user-management/.env
+
+# Docker volumes y archivos temporales
+db_data/
+*.pid
+
+# Archivos de sistema y de IDE
+.DS_Store
+*.iml
+.idea/
+.vscode/
+*.swp
+
+# Archivos de configuración personales
+*.env
+.env.*
